@@ -10,6 +10,8 @@ The data will be visualized in a Web application such as the items, their price,
 
 ## Technical challenges:
 
-Reading data from MongoDB database and organizing for display
-Fetching data to build a popup for each node
-Implementing effective search
+* Reading data from MongoDB database and organizing for display
+
+* Fetching data to build a popup for each node
+
+* Implementing effective search
