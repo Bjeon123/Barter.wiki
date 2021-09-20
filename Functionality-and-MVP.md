@@ -24,4 +24,4 @@ direct messaging
 * The owners of a post will be able to open communication with someone who wants to buy through direct messaging
 
 ## Direct Messaging
-* After a owner of a post opens up messaging with a user, they should be able to see eachothers chat that are updated in live-time
+* After a owner of a post opens up messaging with a user, they should be able to see each others chat that are updated in live-time
